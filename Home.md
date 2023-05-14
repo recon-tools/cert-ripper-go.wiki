@@ -13,7 +13,7 @@ Currently it offers the following features:
 
 **work in progress**
 
-### [Getting Started](https://github.com/recon-tools/cert-ripper-go/wiki/Getting-Started)
-### Fetching Certificate Chains from Remote Hosts
+### [Getting Started](Getting-Started.md)
+### [Fetching Certificate Chains from Remote Hosts](Fetching-Certificate-Chains-from-Remote-Hosts.md)
 ### Working with CSRs (Certificate Signing Request)
 ### Working with Self-Signed Certificates
