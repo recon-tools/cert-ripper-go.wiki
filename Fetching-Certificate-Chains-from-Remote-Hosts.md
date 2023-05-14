@@ -28,6 +28,7 @@ The output of this command will be the certificate chain formatted in OpenSSL TX
 
 <details>
   <summary>Expand Output</summary>
+
   ```
     Found 3 certificates in the certificate chain for ervinszilagyi.dev
     ===========================
@@ -286,6 +287,7 @@ The output of this command will be the certificate chain formatted in OpenSSL TX
             7d:b1:d8:e8:49:82:84:06:9b:2b:e8:6b:4f:01:0c:38:77:2e:
             f9:dd:e7:39
   ```
+  
 </details>
 
 ## `export` subcommand
