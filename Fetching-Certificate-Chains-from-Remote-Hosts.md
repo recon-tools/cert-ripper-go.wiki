@@ -1,5 +1,3 @@
-# Fetching Certificate Chains from Remote Hosts
-
 `cert-ripper` can easily grab the certificate chain from a remote host.
 
 ## `print` subcommand
