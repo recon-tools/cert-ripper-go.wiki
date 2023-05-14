@@ -52,7 +52,7 @@ Examples of usage:
 - Minimally required arguments:
 
 ```bash
-.\cert-ripper.exe request create --commonName ervinszilagyi.dev
+cert-ripper request create --commonName ervinszilagyi.dev
 ```
 
 - All arguments:
