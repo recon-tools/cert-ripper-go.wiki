@@ -9,7 +9,9 @@ Currently it offers the following features:
 - generate and decode certificate signing requests (CSR)
 - generate self-signed certificates
 
-## Table of Contents
+# Table of Contents
+
+**work in progress**
 
 ### [Getting Started](https://github.com/recon-tools/cert-ripper-go/wiki/Getting-Started)
 ### Fetching Certificate Chains from Remote Hosts
