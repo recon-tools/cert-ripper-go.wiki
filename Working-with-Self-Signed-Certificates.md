@@ -42,7 +42,7 @@ Flags:
 Example of usage:
 
 ```bash
-cert-ripper.exe generate fromcsr \
+cert-ripper generate fromcsr \
 --csrPath=csr.pem \
 --validFrom="2023-05-09 15:04:05" \
 --validFor=3600 \
@@ -54,7 +54,7 @@ cert-ripper.exe generate fromcsr \
 We can use the `fromstdio` subcommand to pass all the possible arguments to be able generate a self-signed certificate. This will also generate a private key that will be saved in PEM format nearby the certificate.
 
 ```bash
-cert-ripper.exe generate fromstdio -h                                                                                            
+cert-ripper generate fromstdio -h                                                                                            
 Generate a self-signed certificate
 
 Usage:
