@@ -1,6 +1,6 @@
 # MacOS 
 
-### Install `cert-ripper` with HomeBrew
+## Install `cert-ripper` with HomeBrew
 
 Run the following commands:
 
@@ -11,10 +11,10 @@ brew install cert-ripper-go
 
 Alternatively, we can manually download the executables from the [release](https://github.com/recon-tools/cert-ripper-go/releases) page.
 
-### Debian/Ubuntu
+# Debian/Ubuntu
 
 ppa coming, for now download the executable from the [release](https://github.com/recon-tools/cert-ripper-go/releases) page.
 
-### Windows/Other
+# Windows/Other
 
 Download the executable from the releases page: https://github.com/recon-tools/cert-ripper-go/releases.
