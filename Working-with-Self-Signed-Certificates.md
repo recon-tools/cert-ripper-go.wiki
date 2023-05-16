@@ -44,9 +44,11 @@ Example of usage:
 ```bash
 cert-ripper generate fromcsr \
 --csrPath=csr.pem \
+--privateKeyPath=csr.pem.key \
 --validFrom="2023-05-09 15:04:05" \
 --validFor=3600 \
 --targetPath=certificate.pem
+--isCa
 ```
 
 ## `fromstdio` subcommand
