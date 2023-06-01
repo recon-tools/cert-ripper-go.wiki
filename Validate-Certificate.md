@@ -18,6 +18,6 @@ Flags:
 Example of usage:
 
 ```bash
-.\cert-ripper.exe validate -u google.com
+cert-ripper validate -u google.com
 Certificate for host google.com is valid
 ```
