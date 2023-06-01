@@ -9,12 +9,6 @@ brew tap recon-tools/homebrew-recon-tools
 brew install cert-ripper-go
 ```
 
-## Install with `go get`:
-
-```bash
-go install -v github.com/recon-tools/cert-ripper-go@latest
-```
-
 Alternatively, we can manually download the executables from the [release](https://github.com/recon-tools/cert-ripper-go/releases) page.
 
 # Debian/Ubuntu
