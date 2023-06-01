@@ -31,12 +31,13 @@ Usage:
   cert-ripper generate fromcsr [flags]
 
 Flags:
-      --csrPath string          Path to the CSR in PEM format. (default ".")
+  -s, --csrPath string          [Required] Path to the CSR in PEM format.
   -h, --help                    help for fromcsr
-      --privateKeyPath string   Path to the Private Key in PEM format (default ".")
-      --targetPath string       Path to save the generated certificate (default ".")
-      --validFor int            Duration in days until which the certificates will be valid (default 365)
-      --validFrom string        Creation UTC date formatted as yyyy-mm-dd HH:MM:SS, example: 2006-01-02 15:04:05 (default "now")
+      --isCa                    [Optional] Specify if the currently generated certificate should be its own Certificate Authority.Default: false if not specified
+  -k, --privateKeyPath string   [Required] Path to the Private Key in PEM format
+  -t, --targetPath string       [Optional] Path to save the generated certificate. Default: the certificate will be saved in the current working directory with the name of cert.pem (default "cert.pem")
+      --validFor int            [Optional] Duration in days in days until which the certificates will be valid.Default: 365 days (default 365)
+      --validFrom string        [Optional] Creation UTC date formatted as yyyy-mm-dd HH:MM:SS, example: 2006-01-02 15:04:05 Default: current time (now) (default "now")
 ```
 
 Example of usage:
@@ -56,30 +57,29 @@ cert-ripper generate fromcsr \
 We can use the `fromstdio` subcommand to pass all the possible arguments to be able generate a self-signed certificate. This will also generate a private key that will be saved in PEM format nearby the certificate.
 
 ```bash
-cert-ripper generate fromstdio -h                                                                                            
 Generate a self-signed certificate
 
 Usage:
   cert-ripper generate fromstdio [flags]
 
 Flags:
-      --city strings                                Locality/City (example: New-York). It can accept multiple values divided by comma.
-      --commonName string                           Hostname/Common name (example: domain.com).
-      --country strings                             Country code (example: US). It can accept multiple values divided by comma.
-      --email strings                               Email Addresses. It can accept multiple values divided by comma.
+      --city strings                                [Optional] Locality/City (example: New-York). It can accept multiple values divided by comma. Default: none
+  -c, --commonName string                           [Required] Hostname/Common name (example: domain.com).
+      --country strings                             [Optional] Country code (example: US). It can accept multiple values divided by comma. Default: none
+      --email strings                               [Optional] Email Addresses. It can accept multiple values divided by comma. Default: none
   -h, --help                                        help for fromstdio
-      --isCa                                        Specify if the currently generated certificate should be its own Certificate Authority
-      --oidEmail string                             Object Identifier (OID) Email Address
-      --organization strings                        Organization (example: Acme). It can accept multiple values divided by comma.
-      --organizationUnit strings                    Organization unit (example: IT). It can accept multiple values divided by comma.
-      --postalCode strings                          Postal Code. It can accept multiple values divided by comma.
-      --signatureAlg signatureAlg[=SHA256WithRSA]   Signature Algorithm (allowed values: SHA256WithRSA (default if omitted), SHA384WithRSA, SHA512WithRSA, SHA256WithECDSA, SHA384WithECDSA, SHA512WithECDSA) (default SHA256WithRSA)
-      --state strings                               Province/State (example: California). It can accept multiple values divided by comma.
-      --street strings                              Street Address. It can accept multiple values divided by comma.
-      --subjectAlternativeHost strings              Subject Alternative Hosts. It can accept multiple values divided by comma.
+      --isCa                                        [Optional] Specify if the currently generated certificate should be its own Certificate Authority. Default: false if not specified
+      --oidEmail string                             [Optional] Object Identifier (OID) Email Address. Default: none
+      --organization strings                        [Optional] Organization (example: Acme). It can accept multiple values divided by comma. Default: none
+      --organizationUnit strings                    [Optional] Organization unit (example: IT). It can accept multiple values divided by comma. Default: none
+      --postalCode strings                          [Optional] Postal Code. It can accept multiple values divided by comma. Default: none
+      --signatureAlg signatureAlg[=SHA256WithRSA]   [Optional] Signature Algorithm (allowed values: SHA256WithRSA (default if omitted), SHA384WithRSA, SHA512WithRSA, SHA256WithECDSA, SHA384WithECDSA, SHA512WithECDSA) (default SHA256WithRSA)
+      --state strings                               [Optional] Province/State (example: California). It can accept multiple values divided by comma. Default: none
+      --street strings                              [Optional] Street Address. It can accept multiple values divided by comma. Default: none
+      --subjectAlternativeHost strings              [Optional] Subject Alternative Hosts. It can accept multiple values divided by comma. Default: none
       --targetPath string                           Target path for the CSR to be saved. (default "./cert.pem")
-      --validFor int                                Duration in days until which the certificates will be valid (default 365)
-      --validFrom string                            Creation UTC date formatted as yyyy-mm-dd HH:MM:SS, example: 2006-01-02 15:04:05 (default "now")
+      --validFor int                                [Optional] Duration in days until which the certificates will be valid. Default: 365 days (default 365)
+      --validFrom string                            [Optional] Creation UTC date formatted as yyyy-mm-dd HH:MM:SS, example: 2006-01-02 15:04:05 . Default: current time (now) (default "now")
 ```
 
 - Example of usage:
