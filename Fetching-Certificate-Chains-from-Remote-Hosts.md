@@ -6,14 +6,14 @@ With the print subcommand we can grab the certificate from a remote host and pri
 
 ```bash
 cert-ripper print -h
-Print the certificates from the chain to the standard output
+Fetch the certificate chain from a remote location and print them to the standard output
 
 Usage:
   cert-ripper print [flags]
 
 Flags:
   -h, --help         help for print
-  -u, --url string   URL or hostname for which we would want to grab the certificate chain.
+  -u, --url string   [Required] URL or hostname for which we would want to grab the certificate chain.
 ```
 
 Example of usage:
@@ -296,16 +296,16 @@ The `export` command accepts the following arguments:
 
 ```bash
 cert-ripper export -h
-Export the certificates from the chain and save them into a folder
+Fetch the certificate chain from a remote location and save them in a local directory
 
 Usage:
   cert-ripper export [flags]
 
 Flags:
-  -f, --format certFormat   Exported certificate format; can be 'pem' (default if omitted), 'crt', 'cer', 'der', 'p7b', 'p7c' or 'txt' (default pem)
+  -f, --format certFormat   [Optional] Exported certificate format; can be 'pem' (default if omitted), 'crt', 'cer', 'der', 'p7b', 'p7c' or 'txt' (default <unknown>)
   -h, --help                help for export
-  -p, --path string         Path to a writeable folder where the certificates will be saved. (default ".")
-  -u, --url string          URL or hostname for which we would want to grab the certificate chain.
+  -t, --targetPath string   [Optional] Path to a writeable directory where the certificates will be saved. Default: current working directory. (default ".")
+  -u, --url string          [Required] URL or hostname for which we would want to grab the certificate chain.
 ```
 
 Example of usage:
