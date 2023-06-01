@@ -17,6 +17,7 @@ Currently it offers the following features:
 - [Working with CSRs (Certificate Signing Request)](https://github.com/recon-tools/cert-ripper-go/wiki/Working-with-CSRs-(Certificate-Signing-Request))
 - [Working with Self-Signed Certificates](https://github.com/recon-tools/cert-ripper-go/wiki/Working-with-Self-Signed-Certificates)
 - [Convert Certificate from a Format to Another](https://github.com/recon-tools/cert-ripper-go/wiki/Convert-Certificate-from-a-Format-to-Another)
+- [Validate a Remote Certificate](https://github.com/recon-tools/cert-ripper-go/wiki/Validate-a-Remote-Certificate)
 
 # Contribution
 
