@@ -31,20 +31,20 @@ Usage:
   cert-ripper request create [flags]
 
 Flags:
-      --city strings                                Locality/City (example: New-York). It can accept multiple values divided by comma.
-      --commonName string                           Hostname/Common name (example: domain.com).
-      --country strings                             Country code (example: US). It can accept multiple values divided by comma.
-      --email strings                               Email Addresses. It can accept multiple values divided by comma.
+      --city strings                                [Optional] Locality/City (example: New-York). It can accept multiple values divided by comma. Default: none
+  -c, --commonName string                           [Required] Hostname/Common name (example: domain.com).
+      --country strings                             [Optional] Country code (example: US). It can accept multiple values divided by comma. Default: none
+      --email strings                               [Optional] Email Addresses. It can accept multiple values divided by comma. Default: none
   -h, --help                                        help for create
-      --oidEmail string                             Object Identifier (OID) Email Address
-      --organization strings                        Organization (example: Acme). It can accept multiple values divided by comma.
-      --organizationUnit strings                    Organization unit (example: IT). It can accept multiple values divided by comma.
-      --postalCode strings                          Postal Code. It can accept multiple values divided by comma.
-      --signatureAlg signatureAlg[=SHA256WithRSA]   Signature Algorithm (allowed values: SHA256WithRSA (default if omitted), SHA384WithRSA, SHA512WithRSA, SHA256WithECDSA, SHA384WithECDSA, SHA512WithECDSA) (default SHA256WithRSA)
-      --state strings                               Province/State (example: California). It can accept multiple values divided by comma.
-      --street strings                              Street Address. It can accept multiple values divided by comma.
-      --subjectAlternativeHosts strings             Subject Alternative Hosts. It can accept multiple values divided by comma.
-      --targetPath string                           Target path for the CSR to be saved. (default "./csr.pem")
+      --oidEmail string                             [Optional] Object Identifier (OID) Email Address. Default: none
+      --organization strings                        [Optional] Organization (example: Acme). It can accept multiple values divided by comma. Default: none
+      --organizationUnit strings                    [Optional] Organization unit (example: IT). It can accept multiple values divided by comma. Default: none
+      --postalCode strings                          [Optional] Postal Code. It can accept multiple values divided by comma. Default: none
+      --signatureAlg signatureAlg[=SHA256WithRSA]   [Optional] Signature Algorithm (allowed values: SHA256WithRSA (default if omitted), SHA384WithRSA, SHA512WithRSA, SHA256WithECDSA, SHA384WithECDSA, SHA512WithECDSA) (default SHA256WithRSA)
+      --state strings                               [Optional] Province/State (example: California). It can accept multiple values divided by comma. Default: none
+      --street strings                              [Optional] Street Address. It can accept multiple values divided by comma. Default: none
+      --subjectAlternativeHosts strings             [Optional] Subject Alternative Hosts. It can accept multiple values divided by comma. Default: none
+  -t, --targetPath string                           [Optional] Target path for the CSR to be saved. Default: the certificate signature request will be saved in the current working directory with the name of csr.pem (default "csr.pem")
 ```
 
 Examples of usage:
@@ -89,14 +89,14 @@ Usage:
   cert-ripper request decode [flags]
 
 Flags:
-  -h, --help          help for decode
-      --path string   Path for of the CSR file.
+  -h, --help                help for decode
+  -s, --sourcePath string   [Required] Path for of the CSR file.
 ```
 
 Example of usage:
 
 ```bash
-cert-ripper request decode --path=csr.pem
+cert-ripper request decode --sourcePath=csr.pem
 ```
 
 Expected output:
