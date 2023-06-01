@@ -8,6 +8,7 @@ Currently it offers the following features:
 - save certificates in different formats (PEM, DER, P7B, OpenSSL text)
 - generate and decode certificate signing requests (CSR)
 - generate self-signed certificates
+- convert certificate from a format to another
 
 # Table of Contents
 
@@ -15,6 +16,7 @@ Currently it offers the following features:
 - [Fetching Certificate Chains from Remote Hosts](https://github.com/recon-tools/cert-ripper-go/wiki/Fetching-Certificate-Chains-from-Remote-Hosts)
 - [Working with CSRs (Certificate Signing Request)](https://github.com/recon-tools/cert-ripper-go/wiki/Working-with-CSRs-(Certificate-Signing-Request))
 - [Working with Self-Signed Certificates](https://github.com/recon-tools/cert-ripper-go/wiki/Working-with-Self-Signed-Certificates)
+- [Convert Certificate from A Format to Another](https://github.com/recon-tools/cert-ripper-go/wiki/Convert-Certificate-from-One-Format-to-Another)
 
 # Contribution
 
