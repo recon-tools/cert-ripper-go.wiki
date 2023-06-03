@@ -6,7 +6,7 @@ Run the following commands:
 
 ```bash
 brew tap recon-tools/homebrew-recon-tools
-brew install cert-ripper-go
+brew install cert-ripper
 ```
 
 Alternatively, we can manually download the executables from the [release](https://github.com/recon-tools/cert-ripper-go/releases) page.
